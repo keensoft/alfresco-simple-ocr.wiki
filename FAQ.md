@@ -19,3 +19,18 @@ Don't forget $@ at the end because here all params are forwarded coming from the
 I would recommend to specify all your options in this script and NOT in the ```alfresco-global.properties``` of this add-on, because
 * you only have one place where you specify them
 * you can change the call to the external software without restarting alfresco :-)
+
+## Alternative to previous script
+
+```bash
+#!/usr/bin/env bash
+# set -o xtrace # Uncomment for debugging/troubleshooting
+
+sudo /usr/bin/pdfsandwich "$@"
+```
+
+By quoting your variable, you avoid word splitting. For example, if you passed several options as in `-verbose -lang eng+fra` via `ocr.extra.commands+, pdfsandwich would only run with `-verbose` and without `-lang` or anything after if $@ wasn't quoted.
+
+Also, sudo is more sane than su because it sanitizes arguments.
+
+Setting the `xtrace` option gives a more verbose output in the logs when the command fail. It's quite helpful when troubleshooting.
