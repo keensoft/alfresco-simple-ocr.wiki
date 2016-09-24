@@ -31,7 +31,7 @@ Solution provided by [Coaxial](https://github.com/Coaxial)
 sudo /usr/bin/pdfsandwich "$@"
 ```
 
-By quoting your variable, you avoid word splitting. For example, if you passed several options as in `-verbose -lang eng+fra` via `ocr.extra.commands+, pdfsandwich would only run with `-verbose` and without `-lang` or anything after if $@ wasn't quoted.
+By quoting your variable, you avoid word splitting. For example, if you passed several options as in `-verbose -lang eng+fra` via `ocr.extra.commands`, pdfsandwich would only run with `-verbose` and without `-lang` or anything after if $@ wasn't quoted.
 
 Also, sudo is more sane than su because it sanitizes arguments.
 
