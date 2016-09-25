@@ -22,7 +22,7 @@ I would recommend to specify all your options in this script and NOT in the ```a
 
 ## Alternative to previous script
 
-Solution provided by [Coaxial](https://github.com/Coaxial)
+*Solution provided by [Coaxial](https://github.com/Coaxial)*
 
 ```bash
 #!/usr/bin/env bash
