@@ -1,3 +1,7 @@
+## I want to install OCR server as an external service
+
+[https://angelborroy.wordpress.com/2017/01/19/alfresco-installing-ocr-as-an-external-service/](https://angelborroy.wordpress.com/2017/01/19/alfresco-installing-ocr-as-an-external-service/)
+
 ## I've installed Alfresco in Linux by using the wizard and OCR software does not work properly
 
 *Solution provided by [jk-ots](https://github.com/jk-ots)*
